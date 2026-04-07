@@ -1,0 +1,15 @@
+1.create  the folder 
+
+
+2. after that open it on code editor
+
+3. run the command for the create the node ----- npm init -y
+
+4. create the server file 
+
+
+
+
+
+
+
